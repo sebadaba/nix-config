@@ -68,7 +68,4 @@
         "net.core.default_qdisc" = "fq";
         "net.ipv4.tcp_congestion_control" = "bbr";
       };
-
-      networking.interfaces.tailscale0.mtu = 1200;
-    };
 }
