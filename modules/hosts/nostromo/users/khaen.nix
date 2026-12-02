@@ -39,7 +39,16 @@
           yabridgectl
           wineWow64Packages.waylandFull
           xpipe
+          bottles
+          steam-run
+          calibre
+          ltspice
+          obs-studio
+          kdePackages.kdenlive
+          xournalpp
         ];
+
+        services.easyeffects.enable = true;
 
         home.stateVersion = "26.05";
       };
