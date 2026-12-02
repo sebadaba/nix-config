@@ -33,7 +33,7 @@
         home.packages = with pkgs; [
           qbittorrent
           chromium
-          sonobus
+          #sonobus
           reaper
           yabridge
           yabridgectl
